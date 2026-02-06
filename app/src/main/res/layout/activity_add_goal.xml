@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFC107">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Buat Goal Baru"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:fontFamily="@font/dynapuff"
+            android:layout_marginBottom="30dp"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp"
+            android:layout_marginBottom="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nama Goal"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="5dp"/>
+                <EditText
+                    android:id="@+id/et_goal_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Contoh: Beli Laptop"
+                    android:inputType="text"
+                    android:background="@drawable/bg_rounded_input"
+                    android:padding="12dp"
+                    android:layout_marginBottom="15dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Target Dana (Rp)"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="5dp"/>
+                <EditText
+                    android:id="@+id/et_goal_target"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Contoh: 5000000"
+                    android:inputType="number"
+                    android:background="@drawable/bg_rounded_input"
+                    android:padding="12dp"
+                    android:layout_marginBottom="15dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Tanggal Mulai Nabung"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="5dp"/>
+                <EditText
+                    android:id="@+id/et_goal_date"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Pilih Tanggal Mulai"
+                    android:focusable="false"
+                    android:clickable="true"
+                    android:background="@drawable/bg_rounded_input"
+                    android:padding="12dp"
+                    android:drawableEnd="@android:drawable/ic_menu_my_calendar"
+                    android:layout_marginBottom="15dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Pilih Nominal Nabung Harian:"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp"/>
+
+                <RadioGroup
+                    android:id="@+id/rg_nominal"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:layout_marginBottom="15dp">
+
+                    <RadioButton
+                        android:id="@+id/rb_10k"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="match_parent"
+                        android:text="10rb"
+                        android:gravity="center"
+                        android:button="@null"
+                        android:background="@drawable/bg_radio_selector"
+                        android:textColor="@color/selector_text_radio"
+                        android:layout_marginEnd="4dp"/>
+
+                    <RadioButton
+                        android:id="@+id/rb_20k"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="match_parent"
+                        android:text="20rb"
+                        android:gravity="center"
+                        android:button="@null"
+                        android:background="@drawable/bg_radio_selector"
+                        android:textColor="@color/selector_text_radio"
+                        android:layout_marginEnd="4dp"/>
+
+                    <RadioButton
+                        android:id="@+id/rb_50k"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="match_parent"
+                        android:text="50rb"
+                        android:gravity="center"
+                        android:button="@null"
+                        android:background="@drawable/bg_radio_selector"
+                        android:textColor="@color/selector_text_radio"/>
+                </RadioGroup>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/blue_water_bg"
+                    android:padding="12dp"
+                    android:orientation="vertical"
+                    android:layout_marginBottom="15dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Estimasi Selesai Pada:"
+                        android:textSize="12sp"
+                        android:textColor="#555"/>
+
+                    <TextView
+                        android:id="@+id/tv_estimated_date"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="-"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/blue_link"
+                        android:layout_marginTop="4dp"/>
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Catatan"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="5dp"/>
+                <EditText
+                    android:id="@+id/et_goal_notes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Tulis sesuatu..."
+                    android:inputType="textMultiLine"
+                    android:background="@drawable/bg_rounded_input"
+                    android:padding="12dp"
+                    android:minHeight="80dp"
+                    android:gravity="top"
+                    android:layout_marginBottom="25dp"/>
+
+                <Button
+                    android:id="@+id/btn_save_goal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Simpan Goal"
+                    android:fontFamily="@font/dynapuff"
+                    android:backgroundTint="@color/yellow_primary"
+                    android:textColor="#FFFFFF"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+</ScrollView>

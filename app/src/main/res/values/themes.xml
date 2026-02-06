@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Tabungin" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#FFC107</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#FFC107</item>
+        <item name="colorOnSecondary">#000000</item>
+
+        <item name="android:statusBarColor">#FFC107</item>
+        <item name="android:windowLightStatusBar">true</item> </style>
+
+    <style name="Theme.Tabungin" parent="Base.Theme.Tabungin" />
+</resources>

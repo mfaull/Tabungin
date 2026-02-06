@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/yellow_primary">
+
+    <View
+        android:layout_width="600dp"
+        android:layout_height="350dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="-150dp"
+        android:background="@drawable/bg_splash_bottom" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tabung"
+            android:fontFamily="@font/dynapuff"
+            android:textStyle="bold"
+            android:textColor="@color/white_card"
+            android:textSize="40sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=".in"
+            android:fontFamily="@font/dynapuff"
+            android:textStyle="bold"
+            android:textColor="@color/blue_link"
+            android:textSize="40sp" />
+    </LinearLayout>
+
+</RelativeLayout>

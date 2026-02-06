@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/yellow_primary">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/bg_splash_bottom"
+        android:alpha="0.5"/>
+
+    <LinearLayout
+        android:id="@+id/top_logo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="24dp"
+        android:orientation="horizontal">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tabung"
+            android:fontFamily="@font/dynapuff"
+            android:textStyle="bold"
+            android:textColor="@color/white_card"
+            android:textSize="16sp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=".in"
+            android:fontFamily="@font/dynapuff"
+            android:textStyle="bold"
+            android:textColor="@color/blue_link"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/top_logo"
+        android:layout_marginBottom="80dp"
+        android:clipToPadding="false"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingTop="10dp"
+            android:paddingBottom="40dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp">
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView
+                        android:id="@+id/tv_greeting_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Hi User"
+                        android:fontFamily="@font/dynapuff"
+                        android:textStyle="bold"
+                        android:textColor="@color/white_card"
+                        android:textSize="28sp" />
+                    <View
+                        android:layout_width="120dp"
+                        android:layout_height="4dp"
+                        android:background="@color/blue_link"
+                        android:layout_marginTop="-4dp"/>
+                    <TextView
+                        android:id="@+id/tv_current_date"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Tanggal Hari Ini"
+                        android:fontFamily="@font/dynapuff"
+                        android:textColor="@color/white_card"
+                        android:textSize="14sp"
+                        android:layout_marginTop="4dp"/>
+                </LinearLayout>
+                <ImageView
+                    android:id="@+id/btn_about"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/ic_info"
+                    app:tint="@color/yellow_primary"
+                    android:background="@drawable/bg_card_full_rounded"
+                    android:backgroundTint="@color/white_card"
+                    android:padding="4dp"/>
+            </RelativeLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_goals"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                tools:listitem="@layout/item_goal"/>
+
+            <TextView
+                android:id="@+id/tv_empty_state"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Belum ada goal aktif.\nYuk tambah goal baru!"
+                android:gravity="center"
+                android:textColor="@color/white_card"
+                android:fontFamily="@font/dynapuff"
+                android:layout_marginTop="50dp"
+                android:visibility="gone"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/bottom_nav_container"
+        android:layout_width="300dp"
+        android:layout_height="70dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="30dp"
+        android:background="@drawable/bg_bottom_nav"
+        android:elevation="8dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/nav_home"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_home_filled"
+            app:tint="@color/yellow_primary"
+            android:background="@drawable/bg_white_circle"
+            android:padding="8dp"/>
+        <Space android:layout_width="40dp" android:layout_height="wrap_content"/>
+        <ImageView
+            android:id="@+id/nav_add"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_add_circle"
+            app:tint="@color/white_card"/>
+        <Space android:layout_width="40dp" android:layout_height="wrap_content"/>
+        <ImageView
+            android:id="@+id/nav_user"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_person"
+            app:tint="@color/white_card"/>
+    </LinearLayout>
+
+</RelativeLayout>

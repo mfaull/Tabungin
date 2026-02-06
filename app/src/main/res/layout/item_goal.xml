@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_card_white"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:elevation="4dp"
+    android:layout_marginBottom="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_goal_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nama Goal"
+            android:fontFamily="@font/dynapuff"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:textColor="@color/black_text"/>
+
+        <TextView
+            android:id="@+id/tv_goal_target"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rp 0"
+            android:fontFamily="@font/dynapuff"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="@color/blue_link"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_deadline_info"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Estimasi selesai: -"
+        android:textSize="10sp"
+        android:fontFamily="@font/dynapuff"
+        android:textColor="@color/black_text"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/tv_saved_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Terkumpul: Rp 0"
+        android:textSize="14sp"
+        android:layout_marginTop="8dp"
+        android:fontFamily="@font/dynapuff"
+        android:textStyle="bold"
+        android:textColor="@android:color/darker_gray"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp"
+        android:weightSum="5">
+
+        <FrameLayout
+            android:id="@+id/frame_day_1"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp"
+            android:background="@drawable/bg_day_square"
+            android:backgroundTint="@color/grey_item_bg">
+
+            <TextView
+                android:id="@+id/tv_date_1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="-"
+                android:layout_gravity="center"
+                android:textSize="12sp"
+                android:fontFamily="@font/dynapuff"/>
+
+            <ImageView
+                android:id="@+id/img_water_1"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_gravity="bottom|center_horizontal"
+                android:src="@drawable/ic_water_drop"
+                app:tint="@color/blue_link"
+                android:visibility="gone"/>
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/frame_day_2"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp"
+            android:background="@drawable/bg_day_square"
+            android:backgroundTint="@color/grey_item_bg">
+            <TextView
+                android:id="@+id/tv_date_2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="-"
+                android:layout_gravity="center"
+                android:textSize="12sp"
+                android:fontFamily="@font/dynapuff"/>
+            <ImageView
+                android:id="@+id/img_water_2"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_gravity="bottom|center_horizontal"
+                android:src="@drawable/ic_water_drop"
+                app:tint="@color/blue_link"
+                android:visibility="gone"/>
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/frame_day_3"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp"
+            android:background="@drawable/bg_day_square"
+            android:backgroundTint="@color/grey_item_bg">
+            <TextView
+                android:id="@+id/tv_date_3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="-"
+                android:layout_gravity="center"
+                android:textSize="12sp"
+                android:fontFamily="@font/dynapuff"/>
+            <ImageView
+                android:id="@+id/img_water_3"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_gravity="bottom|center_horizontal"
+                android:src="@drawable/ic_water_drop"
+                app:tint="@color/blue_link"
+                android:visibility="gone"/>
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/frame_day_4"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp"
+            android:background="@drawable/bg_day_square"
+            android:backgroundTint="@color/grey_item_bg">
+            <TextView
+                android:id="@+id/tv_date_4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="-"
+                android:layout_gravity="center"
+                android:textSize="12sp"
+                android:fontFamily="@font/dynapuff"/>
+            <ImageView
+                android:id="@+id/img_water_4"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_gravity="bottom|center_horizontal"
+                android:src="@drawable/ic_water_drop"
+                app:tint="@color/blue_link"
+                android:visibility="gone"/>
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/frame_day_5"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_day_square"
+            android:backgroundTint="@color/grey_item_bg">
+            <TextView
+                android:id="@+id/tv_date_5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="-"
+                android:layout_gravity="center"
+                android:textSize="12sp"
+                android:fontFamily="@font/dynapuff"/>
+            <ImageView
+                android:id="@+id/img_water_5"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_gravity="bottom|center_horizontal"
+                android:src="@drawable/ic_water_drop"
+                app:tint="@color/blue_link"
+                android:visibility="gone"/>
+        </FrameLayout>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_daily_nominal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nabung harian: 0"
+        android:textSize="12sp"
+        android:layout_marginTop="12dp"
+        android:fontFamily="@font/dynapuff"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:textColor="@color/black_text"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btn_check_in"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_button_primary"
+        android:backgroundTint="@color/blue_link"
+        android:text="Nabung Hari Ini!"
+        android:textColor="@color/white_card"
+        android:fontFamily="@font/dynapuff"
+        android:textSize="14sp"
+        android:textAllCaps="false"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_edit"
+            android:layout_width="100dp"
+            android:layout_height="35dp"
+            android:background="@drawable/bg_button_primary"
+            android:text="Edit"
+            android:fontFamily="@font/dynapuff"
+            android:textSize="12sp"
+            android:textAllCaps="false"/>
+
+        <Space android:layout_width="16dp" android:layout_height="wrap_content"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_delete"
+            android:layout_width="100dp"
+            android:layout_height="35dp"
+            android:background="@drawable/bg_button_danger"
+            android:text="Hapus"
+            android:textColor="@color/white_card"
+            android:fontFamily="@font/dynapuff"
+            android:textSize="12sp"
+            android:textAllCaps="false"/>
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/yellow_primary">
+
+    <View
+        android:layout_width="600dp"
+        android:layout_height="350dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="-150dp"
+        android:background="@drawable/bg_splash_bottom" />
+
+    <LinearLayout
+        android:id="@+id/logo_container_verif"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="60dp"
+        android:orientation="horizontal">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tabung"
+            android:fontFamily="@font/dynapuff"
+            android:textStyle="bold"
+            android:textColor="@color/white_card"
+            android:textSize="32sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=".in"
+            android:fontFamily="@font/dynapuff"
+            android:textStyle="bold"
+            android:textColor="@color/blue_link"
+            android:textSize="32sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_marginHorizontal="30dp"
+        android:layout_below="@id/logo_container_verif"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/bg_card_full_rounded"
+        android:orientation="vertical"
+        android:padding="30dp"
+        android:elevation="4dp">
+
+        <ImageView
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_gravity="center"
+            android:src="@android:drawable/ic_dialog_email"
+            app:tint="@color/yellow_primary"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:text="Verifikasi Email"
+            android:textSize="22sp"
+            android:fontFamily="@font/dynapuff"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:textColor="@color/black_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/tv_subtitle"
+            android:text="Masukkan kode OTP yang telah kami kirimkan ke email Anda."
+            android:textSize="14sp"
+            android:fontFamily="@font/dynapuff"
+            android:gravity="center"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"
+            android:textColor="@android:color/darker_gray"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/et_otp_code"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_input_field"
+            android:gravity="center"
+            android:hint="0 0 0 0"
+            android:inputType="number"
+            android:letterSpacing="0.5"
+            android:fontFamily="@font/dynapuff"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_verify"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_button_primary"
+            android:text="Verifikasi"
+            android:textAllCaps="false"
+            android:fontFamily="@font/dynapuff"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"/>
+
+    </LinearLayout>
+</RelativeLayout>
